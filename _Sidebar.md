@@ -12,5 +12,5 @@
 
 4. 산출물
 * [1주차 산출물](https://github.com/boostcampth/boostcamp3_C/wiki/1%EC%A3%BC%EC%B0%A8-%EC%82%B0%EC%B6%9C%EB%AC%BC)
-* 2주차 산출물
-* 3주차 산출물
+* [2주차 산출물](https://github.com/boostcampth/boostcamp3_C/wiki/3%EC%A3%BC%EC%B0%A8-%EC%82%B0%EC%B6%9C%EB%AC%BC)
+* [3주차 산출물](https://github.com/boostcampth/boostcamp3_C/wiki/3%EC%A3%BC%EC%B0%A8-%EC%82%B0%EC%B6%9C%EB%AC%BC)
