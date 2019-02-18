@@ -11,6 +11,6 @@
 * [기능명세서](https://docs.google.com/spreadsheets/d/1Y4Xpb8lSP5qQ53e1NPewsZMmYud5io1H1SQxxZZOmY4/edit?usp=sharing)
 
 4. 산출물
-* 1주차 산출물
+* [1주차 산출물](https://github.com/boostcampth/boostcamp3_C/wiki/1%EC%A3%BC%EC%B0%A8-%EC%82%B0%EC%B6%9C%EB%AC%BC)
 * 2주차 산출물
 * 3주차 산출물
