@@ -3,3 +3,14 @@
 * [문병학](https://github.com/hakzzang)
 * [유지원](https://github.com/weedrice)
 * [최준영](https://github.com/chad1994)
+
+3. 기획서
+* [기획안](https://drive.google.com/file/d/1ui4lvMc81kCAki4UVtxirsg0szLEbqD2/view?usp=sharing)
+* [일정관리](https://docs.google.com/spreadsheets/d/1nQlae8ONeO42Rk9Pr0tZFxilmCsfuNRmOOc4p7cFlYY/edit?usp=sharing)
+* [UI기획](https://drive.google.com/file/d/13BLtMr3i-YnhjuDIkYmLRVolUX6OQnIu/view?usp=sharing)
+* [기능명세서](https://docs.google.com/spreadsheets/d/1Y4Xpb8lSP5qQ53e1NPewsZMmYud5io1H1SQxxZZOmY4/edit?usp=sharing)
+
+4. 산출물
+* 1주차 산출물
+* 2주차 산출물
+* 3주차 산출물
