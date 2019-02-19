@@ -15,7 +15,7 @@
 * [2주차 산출물](https://github.com/boostcampth/boostcamp3_C/wiki/2%EC%A3%BC%EC%B0%A8-%EC%82%B0%EC%B6%9C%EB%AC%BC)
 * [3주차 산출물](https://github.com/boostcampth/boostcamp3_C/wiki/3%EC%A3%BC%EC%B0%A8-%EC%82%B0%EC%B6%9C%EB%AC%BC)
 
-5. [서버](https://github.com/hakzzang/seoul42_server)
+5. [서버](https://github.com/seoul42/seoul42-server)
 
 6. 릴리즈
 7. 느낀점
