@@ -1,8 +1,8 @@
 1. [프로젝트 소개](https://github.com/boostcampth/boostcamp3_C/wiki/%EC%84%9C%EC%9A%B8%EC%82%B4%EC%9D%B4)
 2. 팀소개
-* [문병학](https://github.com/hakzzang)
-* [유지원](https://github.com/weedrice)
-* [최준영](https://github.com/chad1994)
+* [문병학](https://github.com/boostcampth/boostcamp3_C/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C-%EB%AC%B8%EB%B3%91%ED%95%99)
+* [유지원](https://github.com/boostcampth/boostcamp3_C/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C-유지원)
+* [최준영](https://github.com/boostcampth/boostcamp3_C/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C-최준영)
 
 3. 기획서
 * [기획안](https://drive.google.com/file/d/1ui4lvMc81kCAki4UVtxirsg0szLEbqD2/view?usp=sharing)
